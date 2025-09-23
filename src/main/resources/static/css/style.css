@@ -1,0 +1,42 @@
+html {
+    box-sizing: border-box;
+}
+
+*, *::before, *::after {
+    box-sizing: inherit;
+}
+
+body {
+    font-family: 'Tahoma', sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: rgba(201, 244, 133, 0.53);
+    color: black;
+}
+
+.jumbotron {
+    font-size: 72px;
+}
+/*
+.responisve-img {
+   /max-width: 100%;
+    height: auto;
+}
+*/
+.obrazky {
+    display: flex;
+    justify-content: center;
+    gap: 20px; /*takhle se tady píše komentář*/
+}
+
+.obrazky img{
+    width: 500px;
+    height: auto;
+}
+
+.obrazky figure{
+    text-align: center; /*upravuje odsazení popisku pod obrázky*/
+}
